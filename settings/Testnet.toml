@@ -1,0 +1,7 @@
+[network]
+name = "testnet"
+stacks_node_rpc_address = "https://api.testnet.hiro.so"
+deployment_fee_rate = 10
+
+[accounts.deployer]
+mnemonic = "swift input feel simple frown immune twin domain noise supply arch paddle behave helmet habit phrase notice acid scout hockey split must connect endless"

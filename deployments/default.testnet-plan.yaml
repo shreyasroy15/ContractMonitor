@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: contractmoniter
+            expected-sender: ST1PQCVX1KJSZBFG3S6J7K1M7FXV7XCGB65Q1DT8
+            cost: 60500
+            path: "contracts\\contractmoniter.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
